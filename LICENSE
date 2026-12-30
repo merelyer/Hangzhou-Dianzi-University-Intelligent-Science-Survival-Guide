@@ -1,0 +1,96 @@
+Dual License Notice / 双许可协议声明
+====================================
+
+This repository ("Hangzhou Dianzi University All-College Course Materials & Survival Guide Hub",
+originating from `merelyer/Hangzhou-Dianzi-University-Intelligent-Science-Survival-Guide`)
+uses a **dual-license model** for all original works created by the maintainers and contributors:
+
+1. Documentation, study notes, course guides, review outlines, and Markdown navigation pages:
+   Licensed under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.
+2. Original source code snippets, lab reference code, configurations, and utility scripts:
+   Licensed under the **MIT License**.
+
+本仓库原创内容统一采用以下双许可协议：
+1. 文档、原创笔记、复习指南、课程导航页（Markdown 等文本资料）：采用 **CC BY-SA 4.0** 许可协议。
+2. 原创代码片段、实验参考代码与工具脚本：采用 **MIT License** 许可协议。
+
+----------------------------------------------------------------------
+PART 1: DOCUMENTATION LICENSE — CC BY-SA 4.0
+第一部分：文档与原创笔记许可（CC BY-SA 4.0）
+----------------------------------------------------------------------
+
+All original documentation, notes, guides, indexes, and Markdown text files in this
+repository are licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+License (CC BY-SA 4.0).
+
+- Summary / 摘要：https://creativecommons.org/licenses/by-sa/4.0/
+- Full Legal Code / 法律文本全文：https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Under CC BY-SA 4.0, you are free to:
+- **Share** — copy and redistribute the material in any medium or format for any purpose.
+- **Adapt** — remix, transform, and build upon the material for any purpose.
+
+Under the following terms / 须遵守以下条款：
+- **Attribution（署名）** — You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made.
+- **ShareAlike（相同方式共享）** — If you remix, transform, or build upon the material, you
+  must distribute your contributions under the same license (CC BY-SA 4.0) as the original.
+
+----------------------------------------------------------------------
+PART 2: CODE & SCRIPTS LICENSE — MIT LICENSE
+第二部分：原创代码与脚本许可（MIT License）
+----------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 merelyer and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+----------------------------------------------------------------------
+PART 3: EXCLUSIONS & THIRD-PARTY RIGHTS NOTICE
+第三部分：明确排除声明与第三方权利说明
+----------------------------------------------------------------------
+
+1. **Third-Party Linked Repositories / 第三方外部仓库**：
+   Navigation links in this repository that point to external third-party GitHub repositories
+   are for indexing and reference only. All copyrights, trademarks, and license terms of those
+   external repositories remain the property of their respective original authors (see
+   `THIRD_PARTY_LICENSES.md` for details). This repository's dual license does NOT grant any
+   additional rights over linked third-party repositories.
+
+   本仓库中指向第三方外部 GitHub 仓库的导航链接，其原仓库内容的版权与开源协议仍完全归各自原作者所有
+   （详见 `THIRD_PARTY_LICENSES.md`），不受本仓库双许可覆盖。
+
+2. **Non-Original Academic & Institutional Materials / 校方、教师及出版物资料排除**：
+   Any official university exam papers, scanned textbooks, instructor slides (PPT/PDF), or
+   other materials whose copyright belongs to the university, faculty, publishers, or other
+   third parties are **NOT** covered by CC BY-SA 4.0 or MIT License, regardless of where they
+   are referenced or stored.
+
+   任何学校试卷原件、教材扫描件、教师课件 PPT 及其他非作者拥有完整著作权的资料，均**不受**本仓库开源协议覆盖。
+
+3. **Takedown & Rights Inquiry / 权利人异议与下架机制**：
+   This repository is an unofficial student-maintained study index and is not affiliated with
+   Hangzhou Dianzi University. If any copyright holder believes that any content or reference
+   infringes their rights, please open an Issue in this repository specifying the path and
+   proof of rights. We commit to responding within **72 hours** and completing removal or
+   adjustment within **7 days**.
+
+   如任何权利人对本仓库内容有版权异议，请在本仓库提交 Issue 说明具体路径与权利依据，我们承诺 **72 小时内响应、7 日内处理**。
