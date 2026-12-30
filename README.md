@@ -6,7 +6,7 @@
 
 - **找公共基础课**：[公共基础课资料](colleges/00-公共基础课/README.md)（高数、线代、概率论、大学英语、思政等）。
 - **按学院与专业找资料**：[学院与专业分层目录](subject-index/README.md)。
-- **按课程与年份查已有材料**：[课程年份索引](subject-index/智科课程/README.md)。目前可按原资料判断的年份由新到旧，未知年份另列；不会用文件日期冒充考试年份。
+- **按专业课名称查**：[公共课与专业课课程名称索引](subject-index/COURSES.md) · [已有资料按年份](subject-index/智科课程/README.md)。目前可按原资料判断的年份由新到旧，未知年份另列；不会用文件日期冒充考试年份。
 - **补充资料或纠错**：[打开投稿表单](https://github.com/merelyer/Hangzhou-Dianzi-University-Intelligent-Science-Survival-Guide/issues/new?template=submit-material.md) · [贡献指南](CONTRIBUTING.md)。
 
 ## 学院与专业
@@ -43,7 +43,13 @@
 
 ## 一起完善资料库
 
-欢迎原创课程笔记、复习经验、实验心得、课程学习路线、好用的开源仓库链接，以及对已有条目的纠错。不会 Git 也可以直接[打开投稿表单](https://github.com/merelyer/Hangzhou-Dianzi-University-Intelligent-Science-Survival-Guide/issues/new?template=submit-material.md)；会 Git 的同学请看[贡献指南](CONTRIBUTING.md)。
+欢迎原创课程笔记、复习经验、实验心得、课程学习路线、好用的开源仓库链接，以及对已有条目的纠错。**特别欢迎每位同学发 Pull Request（PR），把本专业尚缺的资料和课程导航补起来！**
+
+1. 点击右上角 **Fork**，创建自己的仓库副本。
+2. 按「学院 → 专业 → 课程 → 年份」补充索引；无明确年份标待核验，无转载许可只放链接。
+3. 提交修改并发起 **Pull Request**，附原始出处、许可及资料适用课程；一起把资料库越做越完整。
+
+不会 Git 也可以直接[打开投稿表单](https://github.com/merelyer/Hangzhou-Dianzi-University-Intelligent-Science-Survival-Guide/issues/new?template=submit-material.md)；会 Git 的同学请看[贡献指南](CONTRIBUTING.md)。
 
 ## 版权与使用说明
 
