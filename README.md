@@ -20,7 +20,7 @@
 
 | 层级 | 内容 | 处理规则 |
 | --- | --- | --- |
-| **第一层 · 原创层** | 原创主仓原有的智科 3 年原创资料（`materials-lite/`）、各学院同学投稿的原创笔记与指南 | **100% 保留原样**；本仓库原创内容统一采用 **CC-BY-SA-4.0（文档）+ MIT（代码）** 双许可（详见 [LICENSE](LICENSE)）并署名贡献者 |
+| **第一层 · 原创层** | 原智科三年积累的历史资料（`materials-lite/`，第三方材料权利和许可不变），以及各学院同学授权分享的原创笔记与指南 | **100% 保留原样**；本仓库原创内容统一采用 **CC-BY-SA-4.0（文档）+ MIT（代码）** 双许可（详见 [LICENSE](LICENSE)）并署名贡献者 |
 | **第二层 · 合规复用层** | 仅限明确开源协议（MIT / Apache-2.0 / CC-BY / CC-BY-SA）的仓库 | 只列「可署名整合清单 + 标准署名格式」，见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)；**本库目前 0 个第三方文件入库** |
 | **第三层 · 导航索引层** | 其余无协议（默认版权保留）、GPL、自定义条款的杭电仓库 | **绝不搬运原文件**，只登记「仓库名 + 链接 + 覆盖课程 + 内容类型 + Star + 协议 + 原创摘要」 |
 
@@ -69,7 +69,7 @@
 - **仅 1 个仓库、实质空白（2 个学院）**：会计学院（仅 1 条 2015 年课程系统安装说明）、数字媒体与文法学院（仅 1 个数媒技术指南）。
 - **有资料但缺口明显**：通信工程学院、自动化学院（智科原创很强，但自动化 / 电气 / 人工智能专业课仍缺）、卓越学院、数学科学学院、网络空间安全学院。
 
-> 认领方式：会 Git 就按 [CONTRIBUTING.md](CONTRIBUTING.md) 提 PR；不会 Git 就直接填 [Issue 投稿模板](.github/ISSUE_TEMPLATE/submit-material.md)，像问卷一样填完就行。**你的一份笔记，就是下一个学弟学妹少走的一条弯路。**
+> 认领方式：会 Git 就按 [CONTRIBUTING.md](CONTRIBUTING.md) 提 PR；不会 Git 就直接填 [Issue 投稿模板](https://github.com/merelyer/Hangzhou-Dianzi-University-Intelligent-Science-Survival-Guide/issues/new?template=submit-material.md)，像问卷一样填完就行。**你的一份笔记，就是下一个学弟学妹少走的一条弯路。**
 
 ## 智科核心路线（原有内容 · 100% 保留）
 
@@ -172,7 +172,7 @@ git lfs pull
 **升级后的两条投稿通道（全校同学都适用）：**
 
 1. **会 Git / 想自己动手**：读 [CONTRIBUTING.md](CONTRIBUTING.md) → Fork → 在对应学院页的导航表加一行，或新增原创 Markdown → 提 PR。
-2. **不会 Git / 只想投个稿**：直接填 [Issue 投稿模板：submit-material.md](.github/ISSUE_TEMPLATE/submit-material.md)（GitHub 网页 → Issues → New issue → 选择「投稿资料 / 推荐仓库」），支持原创笔记投稿、仓库推荐、纠错补链接。**推荐无协议仓库时我们只登记链接，不搬运文件。**
+2. **不会 Git / 只想投个稿**：直接填 [Issue 投稿模板：submit-material.md](https://github.com/merelyer/Hangzhou-Dianzi-University-Intelligent-Science-Survival-Guide/issues/new?template=submit-material.md)（GitHub 网页 → Issues → New issue → 选择「投稿资料 / 推荐仓库」），支持原创笔记投稿、仓库推荐、纠错补链接。**推荐无协议仓库时我们只登记链接，不搬运文件。**
 
 ## 声明
 
