@@ -4,6 +4,9 @@
 
 [← 总库首页](../../README.md) · [课程总索引](../../COURSE_INDEX.md) · [贡献指南](../../CONTRIBUTING.md) · [第三方许可清单](../../THIRD_PARTY_LICENSES.md)
 
+
+**[按专业/方向找资料与年份](../../subject-index/04-%E8%87%AA%E5%8A%A8%E5%8C%96%E5%AD%A6%E9%99%A2%EF%BC%88%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A2%EF%BC%89.md)**
+
 ---
 
 ## ⭐ 置顶：智能科学与技术原创主仓（3 年磨一剑）

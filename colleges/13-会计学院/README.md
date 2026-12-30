@@ -4,6 +4,9 @@
 
 [← 总库首页](../../README.md) · [课程总索引](../../COURSE_INDEX.md) · [贡献指南](../../CONTRIBUTING.md) · [第三方许可清单](../../THIRD_PARTY_LICENSES.md)
 
+
+**[按专业/方向找资料与年份](../../subject-index/13-%E4%BC%9A%E8%AE%A1%E5%AD%A6%E9%99%A2.md)**
+
 ---
 
 ## 一、学院官网与 2026 本科专业

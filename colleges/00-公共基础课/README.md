@@ -4,6 +4,9 @@
 
 [← 总库首页](../../README.md) · [课程总索引](../../COURSE_INDEX.md) · [贡献指南](../../CONTRIBUTING.md) · [第三方许可清单](../../THIRD_PARTY_LICENSES.md)
 
+
+**[按专业/方向找资料与年份](../../subject-index/00-%E5%85%AC%E5%85%B1%E5%9F%BA%E7%A1%80%E8%AF%BE.md)**
+
 ---
 
 ## 一、覆盖范围与承担单位
